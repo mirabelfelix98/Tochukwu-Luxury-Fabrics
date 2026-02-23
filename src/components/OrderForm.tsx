@@ -35,7 +35,7 @@ const OrderForm = () => {
           <motion.span 
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6 }}
             className="text-gold-500 tracking-[0.2em] uppercase text-sm font-medium"
           >
@@ -44,7 +44,7 @@ const OrderForm = () => {
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-3xl md:text-4xl font-serif text-white mt-4"
           >
@@ -55,7 +55,7 @@ const OrderForm = () => {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="bg-charcoal p-4 md:p-8 rounded-xl border border-white/10 shadow-2xl"
         >

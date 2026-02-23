@@ -8,7 +8,7 @@ const Footer = () => {
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
             <h3 className="text-2xl font-serif text-gold-400 tracking-wider font-bold mb-6">TOCHUKWU</h3>
@@ -20,7 +20,7 @@ const Footer = () => {
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <h4 className="text-white font-serif mb-6">Explore</h4>
@@ -35,7 +35,7 @@ const Footer = () => {
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <h4 className="text-white font-serif mb-6">Contact</h4>
@@ -63,7 +63,7 @@ const Footer = () => {
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
             <h4 className="text-white font-serif mb-6">Newsletter</h4>
@@ -85,7 +85,7 @@ const Footer = () => {
         <motion.div 
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.4 }}
           className="border-t border-white/5 pt-12 flex flex-col md:flex-row justify-between items-center gap-6"
         >

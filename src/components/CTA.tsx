@@ -10,7 +10,7 @@ const CTA = () => {
         <motion.span 
           initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6 }}
           className="text-gold-500 tracking-[0.2em] uppercase text-sm font-medium"
         >
@@ -19,7 +19,7 @@ const CTA = () => {
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-4xl md:text-6xl font-serif text-white mt-6 mb-8"
         >
@@ -28,7 +28,7 @@ const CTA = () => {
         <motion.p 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-xl text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed"
         >
@@ -38,7 +38,7 @@ const CTA = () => {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           <a 

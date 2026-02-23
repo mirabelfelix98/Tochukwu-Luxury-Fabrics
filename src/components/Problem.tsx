@@ -10,7 +10,7 @@ const Problem = () => {
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6 }}
             className="text-3xl md:text-4xl font-serif text-white mb-8 italic"
           >
@@ -21,7 +21,7 @@ const Problem = () => {
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               You wake up early, mentally preparing for the wedding, church program, or corporate event you’ve been looking forward to. You’ve got everything planned—your shoes, your watch, your hairstyle—but deep down, you feel a twinge of doubt.
@@ -29,7 +29,7 @@ const Problem = () => {
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
             >
               You think about the last time you bought fabric. You remember the disappointment. The texture wasn’t right. The color looked flat under the lights. Even your tailor struggled to make it sit well.
@@ -37,7 +37,7 @@ const Problem = () => {
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
               And now, another event is approaching. You don’t just want to look okay—you want to stand out. You want people to notice quietly, to nod in approval without saying a word. But you can’t shake the worry that the fabric you choose will make you look ordinary, blending in with the crowd while someone else walks in looking sharper, more refined, more “present.”
@@ -50,7 +50,7 @@ const Problem = () => {
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.8 }}
             className="order-2 md:order-1"
           >
@@ -64,7 +64,7 @@ const Problem = () => {
             <motion.h3 
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6 }}
               className="text-2xl md:text-3xl font-serif text-white mb-6"
             >
@@ -74,7 +74,7 @@ const Problem = () => {
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-gray-400 mb-6 leading-relaxed"
             >
@@ -83,7 +83,7 @@ const Problem = () => {
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-gray-400 leading-relaxed"
             >
@@ -96,7 +96,7 @@ const Problem = () => {
         <motion.div 
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.8 }}
           className="bg-charcoal p-8 md:p-12 border-l-2 border-gold-500"
         >

@@ -109,7 +109,7 @@ const Collection = () => {
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
             <span className="text-gold-500 tracking-[0.2em] uppercase text-sm font-medium">The Vehicle</span>
@@ -130,7 +130,7 @@ const Collection = () => {
           <motion.button 
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
             onClick={() => setShowAll(!showAll)}
             className="hidden md:block text-gold-400 border-b border-gold-400 pb-1 hover:text-white hover:border-white transition-colors mt-8 md:mt-0"
@@ -145,7 +145,7 @@ const Collection = () => {
               key={product.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               whileHover={{ y: -10 }}
               className="group cursor-pointer"

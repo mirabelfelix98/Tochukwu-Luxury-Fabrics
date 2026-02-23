@@ -28,7 +28,7 @@ const Hero = () => {
               "0px 0px 0px rgba(234, 179, 8, 0)"
             ]
           }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ 
             opacity: { duration: 0.8 },
             y: { duration: 0.8 },
@@ -55,7 +55,7 @@ const Hero = () => {
         <motion.h1 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-4xl md:text-6xl lg:text-7xl font-serif leading-tight mb-8 text-white"
         >
@@ -65,7 +65,7 @@ const Hero = () => {
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.4 }}
           className="flex flex-col md:flex-row gap-4 justify-center items-center mt-12"
         >
@@ -88,7 +88,7 @@ const Hero = () => {
         <motion.div 
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-16 relative z-10"
         >
