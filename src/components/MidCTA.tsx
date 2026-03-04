@@ -9,7 +9,7 @@ const MidCTA = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.3 }}
         >
           <h3 className="text-2xl md:text-3xl font-serif font-bold mb-2">Don't let another event pass you by.</h3>
           <p className="text-rich-black/80 font-medium">Upgrade your wardrobe with fabrics that command respect.</p>
@@ -19,7 +19,7 @@ const MidCTA = () => {
           initial={{ opacity: 0, x: 20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
+          transition={{ duration: 0.3, delay: 0.2 }}
         >
           <a 
             href="https://tally.so/r/jayX5J"

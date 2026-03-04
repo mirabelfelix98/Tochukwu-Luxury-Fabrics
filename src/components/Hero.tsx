@@ -10,6 +10,8 @@ const Hero = () => {
           src="https://images.unsplash.com/photo-1594938298603-c8148c4729d7?q=80&w=2070&auto=format&fit=crop" 
           alt="Luxury Fabric Texture" 
           className="w-full h-full object-cover opacity-40"
+          loading="eager"
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-rich-black/60 via-rich-black/40 to-rich-black"></div>
       </div>
@@ -30,21 +32,21 @@ const Hero = () => {
           }}
           viewport={{ once: true }}
           transition={{ 
-            opacity: { duration: 0.8 },
-            y: { duration: 0.8 },
+            opacity: { duration: 0.5 },
+            y: { duration: 0.5 },
             scale: {
               duration: 2,
               repeat: Infinity,
               repeatType: "reverse",
               ease: "easeInOut",
-              delay: 0.8
+              delay: 0.5
             },
             boxShadow: {
               duration: 2,
               repeat: Infinity,
               repeatType: "reverse",
               ease: "easeInOut",
-              delay: 0.8
+              delay: 0.5
             }
           }}
           className="bg-gold-500 text-rich-black font-bold py-2 px-4 md:py-3 md:px-6 rounded-full inline-block tracking-normal md:tracking-wider uppercase text-[10px] md:text-sm mb-8 whitespace-nowrap"
@@ -56,7 +58,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
           className="text-4xl md:text-6xl lg:text-7xl font-serif leading-tight mb-8 text-white"
         >
           Why search the world for <span className="text-gold-400">premium Senator materials</span> when we already <span className="text-gold-400">did it for you?</span>
@@ -66,7 +68,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.4 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
           className="flex flex-col md:flex-row gap-4 justify-center items-center mt-12"
         >
           <a 
@@ -89,13 +91,17 @@ const Hero = () => {
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.6 }}
+          transition={{ duration: 0.5, delay: 0.3 }}
           className="mt-16 relative z-10"
         >
           <img 
             src="https://i.ibb.co/xShMHCQ6/In-Shot-20260218-154606245.jpg" 
             alt="Tochukwu Luxury Style" 
             className="w-full max-w-lg mx-auto rounded-2xl shadow-2xl border border-white/10"
+            loading="eager"
+            fetchPriority="high"
+            width="512"
+            height="512"
           />
         </motion.div>
       </div>

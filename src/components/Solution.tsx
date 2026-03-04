@@ -14,7 +14,7 @@ const Solution = () => {
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.3 }}
             className="text-gold-500 tracking-[0.2em] uppercase text-sm font-medium"
           >
             The Shift
@@ -23,7 +23,7 @@ const Solution = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
+            transition={{ duration: 0.3, delay: 0.1 }}
             className="text-4xl md:text-5xl font-serif text-white mt-4 mb-8"
           >
             A New Perspective
@@ -32,7 +32,7 @@ const Solution = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            transition={{ duration: 0.3, delay: 0.2 }}
             className="text-xl text-gray-300 leading-relaxed"
           >
             What if you stopped thinking like a buyer looking for “fabric” and started thinking like a man investing in how the world sees him?
@@ -45,7 +45,7 @@ const Solution = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
+              transition={{ duration: 0.3 }}
               className="text-3xl font-serif text-white mb-6"
             >
               The Path to Presence
@@ -54,7 +54,7 @@ const Solution = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.1 }}
+              transition={{ duration: 0.3, delay: 0.1 }}
               className="text-gray-400 mb-8 leading-relaxed"
             >
               The solution is simple: stop settling for fabric that fails after the first wash, fabric that struggles under your tailor’s scissors, fabric that fades or looks cheap in photos.
@@ -63,7 +63,7 @@ const Solution = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
+              transition={{ duration: 0.3, delay: 0.2 }}
               className="text-gray-400 mb-8 leading-relaxed"
             >
               You need a method—a reliable way to always walk into any event confident that your outfit matches your level.
@@ -72,7 +72,7 @@ const Solution = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.3 }}
+              transition={{ duration: 0.3, delay: 0.3 }}
               className="text-gray-400 mb-8 leading-relaxed"
             >
               The method is not complicated. It’s about sourcing material that has been carefully chosen for quality, texture, and durability. Material that your tailor enjoys working with, and that keeps its premium look every time you wear it.
@@ -83,7 +83,7 @@ const Solution = () => {
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.4 }}
             className="relative"
           >
             <div className="absolute -inset-4 border border-gold-500/30 z-0 transform rotate-3"></div>
@@ -91,6 +91,9 @@ const Solution = () => {
               src="https://images.unsplash.com/photo-1550614000-4b9519e02a29?q=80&w=2062&auto=format&fit=crop" 
               alt="Premium Fabric Detail" 
               className="relative z-10 w-full h-auto shadow-2xl grayscale hover:grayscale-0 transition-all duration-700"
+              loading="lazy"
+              width="500"
+              height="400"
             />
           </motion.div>
         </div>

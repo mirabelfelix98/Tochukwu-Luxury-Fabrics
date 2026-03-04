@@ -99,8 +99,13 @@ const allProducts = [
 ];
 
 const Collection = () => {
-  const [showAll, setShowAll] = useState(false);
-  const visibleProducts = showAll ? allProducts : initialProducts;
+  const [visibleCount, setVisibleCount] = useState(4);
+  const visibleProducts = allProducts.slice(0, visibleCount);
+  const hasMore = visibleCount < allProducts.length;
+
+  const handleLoadMore = () => {
+    setVisibleCount(prev => Math.min(prev + 12, allProducts.length));
+  };
 
   return (
     <section id="collection" className="py-24 bg-charcoal">
@@ -110,7 +115,7 @@ const Collection = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.3 }}
           >
             <span className="text-gold-500 tracking-[0.2em] uppercase text-sm font-medium">The Vehicle</span>
             <h2 className="text-4xl md:text-5xl font-serif text-white mt-4">Tochukwu Luxury Fabrics</h2>
@@ -127,16 +132,20 @@ const Collection = () => {
               <p>We are not just selling cloth. We are helping you align your appearance with your success, giving you a wardrobe that reflects your status, taste, and growth.</p>
             </div>
           </motion.div>
-          <motion.button 
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            onClick={() => setShowAll(!showAll)}
-            className="hidden md:block text-gold-400 border-b border-gold-400 pb-1 hover:text-white hover:border-white transition-colors mt-8 md:mt-0"
-          >
-            {showAll ? "View Less" : "View Full Catalog"}
-          </motion.button>
+          
+          {/* Desktop Load More Button (Initial) */}
+          {hasMore && (
+            <motion.button 
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.3, delay: 0.2 }}
+              onClick={handleLoadMore}
+              className="hidden md:block text-gold-400 border-b border-gold-400 pb-1 hover:text-white hover:border-white transition-colors mt-8 md:mt-0"
+            >
+              View More Catalogue
+            </motion.button>
+          )}
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-5xl mx-auto">
@@ -146,31 +155,37 @@ const Collection = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              whileHover={{ y: -10 }}
+              transition={{ duration: 0.3, delay: (index % 4) * 0.1 }}
+              whileHover={{ y: -5 }}
               className="group cursor-pointer"
             >
               <div className="aspect-[3/4] overflow-hidden bg-rich-black mb-4 relative">
                 <img 
                   src={product.image} 
                   alt={product.name}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100"
+                  loading="lazy"
+                  width="300"
+                  height="400"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100"
                 />
-                <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
               </div>
               <h3 className="text-xl font-serif text-white group-hover:text-gold-400 transition-colors">{product.name}</h3>
             </motion.div>
           ))}
         </div>
 
-        <div className="mt-12 text-center md:hidden">
-          <button 
-            onClick={() => setShowAll(!showAll)}
-            className="text-gold-400 border-b border-gold-400 pb-1 hover:text-white hover:border-white transition-colors"
-          >
-            {showAll ? "View Less" : "View Full Catalog"}
-          </button>
-        </div>
+        {/* Mobile Load More Button */}
+        {hasMore && (
+          <div className="mt-12 text-center md:hidden">
+            <button 
+              onClick={handleLoadMore}
+              className="text-gold-400 border-b border-gold-400 pb-1 hover:text-white hover:border-white transition-colors"
+            >
+              View More Catalogue
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );
